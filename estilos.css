@@ -1,0 +1,165 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#0b1d2a;
+color:white;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+background:#07141f;
+padding:30px;
+border-bottom:3px solid #00bfff;
+}
+
+.subtitulo{
+color:#b8d7ff;
+}
+
+/* BOTONES SUPERIORES */
+
+.botones{
+text-align:center;
+margin:20px;
+}
+
+button{
+padding:10px 18px;
+margin:5px;
+background:#00bfff;
+border:none;
+border-radius:6px;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:#0099cc;
+}
+
+/* BUSCADOR */
+
+.buscador{
+text-align:center;
+margin:20px;
+}
+
+#buscador{
+padding:10px;
+width:260px;
+border-radius:6px;
+border:none;
+}
+
+/* FILTROS */
+
+.filtro{
+text-align:center;
+margin:20px;
+}
+
+.filtro button{
+background:#1c3c52;
+}
+
+/* GRID CLUBES */
+
+.contenedor-clubes{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+padding:30px;
+}
+
+/* TARJETAS */
+
+.tarjeta{
+background:#122b3a;
+border-radius:10px;
+padding:15px;
+text-align:center;
+box-shadow:0 0 10px black;
+transition:0.3s;
+}
+
+.tarjeta:hover{
+transform:translateY(-6px);
+box-shadow:0 8px 20px black;
+}
+
+.tarjeta h2{
+color:#00bfff;
+}
+
+/* IMAGENES */
+
+.logo{
+width:60px;
+margin:10px;
+}
+
+.imagen{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:6px;
+}
+
+/* MAPA */
+
+iframe{
+width:100%;
+height:150px;
+margin-top:10px;
+border:0;
+border-radius:6px;
+}
+
+/* FORMULARIOS */
+
+#registro,
+#consulta{
+max-width:400px;
+margin:40px auto;
+background:#122b3a;
+padding:25px;
+border-radius:10px;
+box-shadow:0 0 10px black;
+}
+
+input,select{
+width:90%;
+padding:10px;
+margin:10px 0;
+border:none;
+border-radius:6px;
+}
+
+/* RESULTADO */
+
+#resultado{
+text-align:center;
+margin:20px;
+font-size:18px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+.contenedor-clubes{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:600px){
+
+.contenedor-clubes{
+grid-template-columns:1fr;
+}
+
+}
